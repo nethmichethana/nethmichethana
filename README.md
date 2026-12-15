@@ -12,7 +12,7 @@
 
 ## 🌷 About Me
 
-✨ **Name:** Nethmi Chethana  
+✨ **Name:**Chethana Ekanayaka
 🎓 **Program:** HDSE 75  
 🏫 **Institute:** IJSE  
 💻 **Field:** Software Engineering  
